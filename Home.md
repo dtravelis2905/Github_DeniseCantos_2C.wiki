@@ -12,4 +12,4 @@ En Brawl Stars podemos encontrar diferentes tipos de personajes:
 
 Dentro de la clase ***luchador***:
 ### Shelly
-[![Imagen de Shelly](https://media.vandal.net/m/1-2019/2019122041669_1.jpg)](http://www.limni.net)
+[![Imagen de Shelly](https://media.vandal.net/m/1-2019/2019122041669_1.jpg)](Shelly)
