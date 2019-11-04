@@ -1,3 +1,5 @@
+# Personajes
+
 En Brawl Stars podemos encontrar diferentes tipos de personajes:
 * Luchador
 * Peso pesado
