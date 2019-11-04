@@ -11,4 +11,4 @@
 **Modos de juego**|Un jugador/Multijugador
 **Clasificación**|Pegi 7
 
-[Página inicial](Home)
+[Siguiente página](Personajes)
