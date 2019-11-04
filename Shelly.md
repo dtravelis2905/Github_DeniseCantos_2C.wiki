@@ -13,4 +13,4 @@
 **Velocidad de movimiento**|720
 **Habilidad estelar**| Ralentiza a todos los enemigos situados en el área de efecto de su ataque
 
-[Página inicial](Home)
+[Página inicial](Home) [Página de personajes](Personajes)
