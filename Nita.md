@@ -13,4 +13,4 @@
 **Velocidad de movimiento**|720
 **Habilidad estelar**| Nita recupera salud por cada ataque que acierte su oso y viceversa.
 
-[[Página anterior](https://media.vandal.net/m/1-2019/2019122041669_1.jpg)](Shelly)
+[Página anterior](Shelly)
