@@ -16,4 +16,4 @@ Dentro de la clase ***luchador*** tenemos dos buenos ejemplos:
 ### Nita
 [![Imagen de Nita](https://vignette.wikia.nocookie.net/brawlstars/images/f/fc/Brawler_Nita_Defecto.png/revision/latest?cb=20190106113939&path-prefix=es)](Shelly)
 
-[Anterior página](Home)
+[Página anterior](Home)
