@@ -2,7 +2,7 @@
 # BRAWL STARS
  Brawl Stars, un videojuego para móvil lleno de frenéticas batallas ambientado en el Viejo Oeste, desarrollado por Supercell.
 
-***Características***|-
+***Datos***|-
 ------|-----
 **Desarrolladora**|Supercell
 **Plataformas**|iOS y Android
